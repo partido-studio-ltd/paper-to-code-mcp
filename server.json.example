@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.<verified-namespace>/paper-to-code-mcp",
+  "title": "paper-to-code-mcp",
+  "description": "Trace research papers to candidate repositories, public models, and datasets with explicit evidence labels.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/partido-studio-ltd/paper-to-code-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "<publish-paper-to-code-mcp-to-pypi-first>",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
